@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>John Matthew T. Gadut | Information Technology Student</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #333;
+        }
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            object-fit: cover;
+            border: 3px solid #fff;
+            cursor: pointer;
+        }
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+            background: white;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #0f172a;
+        }
+        .skills span {
+            display: inline-block;
+            background: #e2e8f0;
+            padding: 8px 12px;
+            margin: 6px;
+            border-radius: 5px;
+        }
+        .project {
+            margin-bottom: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        .contact-info p {
+            margin: 6px 0;
+        }
+        .images {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .images img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid #e2e8f0;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .images img:hover {
+            transform: scale(1.05);
+        }
+        #lightbox {
+            position: fixed;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            top: 0; left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 1000;
+        }
+        #lightbox img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            transition: transform 0.3s;
+        }
+        #lightbox.show {
+            display: flex;
+            animation: fadeIn 0.3s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <img src="Prof.png" alt="John Matthew T. Gadut">
+    <h1>John Matthew T. Gadut</h1>
+    <p>Information Technology Student</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+       I am an Information Technology student with a passion for building 
+       clean and functional software. I enjoy solving technical problems and continuously learning 
+       new technologies to deliver effective and reliable IT solutions. I am eager to contribute my skills
+       to real-world projects and grow as a developer through practical experience.
+    </p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Node.js</span>
+        <span>MySQL</span>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Project 1 – Simple E-Commerce Website</h3>
+        <p>
+            A simple e-commerce website built using HTML, CSS, and JavaScript. 
+            This project demonstrates product listings, a shopping cart, and basic interactivity 
+            without using a database.
+        </p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+        <p><a href="https://john21525.github.io/HCI/">View on GitHub</a></p>
+        <div class="images">
+            <img src="E1.jpg" alt="E-Commerce Website Screenshot">
+            <img src="E2.jpg" alt="E-Commerce Website Screenshot 2">
+        </div>
+    </div>
+
+    <div class="project">
+        <h3>Project 2 – Group Portfolio Website</h3>
+        <p>
+            A group portfolio website built using HTML and CSS to showcase my
+            skills as a developer.
+        </p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+        <p><a href="https://john21525.github.io/GE-ELEC-2-Updated/">View on GitHub</a></p>
+        <div class="images">
+            <img src="P1.jpg" alt="Project 2 Screenshot">
+            <img src="P2.jpg" alt="Project 2 Screenshot 2">
+        </div>
+    </div>
+
+</section>
+
+<section>
+    <h2>Services</h2>
+    <ul>
+        <li>Web Development – Building responsive and functional websites</li>
+        <li>Bug Fixing – Identifying and resolving software issues</li>
+        <li>UI/UX Design – Designing user-friendly interfaces</li>
+    </ul>
+</section>
+<section>
+    <h2>Education</h2>
+    <p><strong>Bachelor of Information Technology</strong><br>
+       University of Eastern Pangasinan (2024 – Present)</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:gadutjohnmatthew@gmail.com">gadutjohnmatthew@gmail.com</a></p>
+        <p><strong>Phone:</strong> +63 995 5977 846</p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/john21525">github.com/john21525</a></p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/john-matthew-gadut-a57296352/">https://www.linkedin.com/in/john-matthew-gadut-a57296352/</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 John Matthew T. Gadut — Information Technology Student</p>
+</footer>
+
+
+<div id="lightbox">
+    <img src="" alt="Zoomed Image">
+</div>
+
+<script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = lightbox.querySelector('img');
+
+
+    document.querySelectorAll('.images img, header img').forEach(img => {
+        img.addEventListener('click', () => {
+            lightboxImg.src = img.src;
+            lightbox.classList.add('show');
+        });
+    });
+
+    lightbox.addEventListener('click', () => {
+        lightbox.classList.remove('show');
+    });
+</script>
+
+</body>
+</html>
